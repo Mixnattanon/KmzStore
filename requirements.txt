@@ -1,0 +1,4 @@
+pytest
+pytest-notebook
+google-generativeai
+ipykernel
